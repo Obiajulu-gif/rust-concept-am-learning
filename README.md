@@ -1,43 +1,72 @@
 # Learn to Code with Rust
 
-![Github Download](assets/RustCrab.png)
+Welcome to the **Learn to Code with Rust** project repository. This repository contains comprehensive course materials and practical examples designed to help me master Rust programming concepts through hands-on learning.
 
-Welcome! These are the course materials for the **Learn to Code with Rust** course.
+## Project Overview
 
-To download the content, you can either clone this repository with Git or download the repository manually. A repository (or repo) is a technical term for a project managed by Git.
+This repository is organized into multiple directories, each representing a distinct Rust concept or module. Every major folder is a standalone Cargo project, allowing you to explore and experiment with Rust features in isolation. The structure is designed to facilitate progressive learning, from basic syntax to advanced topics.
 
-### To clone repository with Git:
+## Directory Structure and Contents
 
-In Terminal/PowerShell, navigate to the directory where you'd like to download the `learn-to-code-with-rust` course materials. 
+- **assets/**: Contains images and supporting documents (e.g., `RustCrab.png`, `GithubDownload.png`, `OpenFolder.png`, `SampleFolder.png`) used throughout the course materials and README for visual guidance.
 
-Execute `git clone git@github.com:paskhaver/learn-to-code-with-rust.git` to clone the repository to your computer.
+- **getting-started/**: Introductory resources, including PDFs such as "Intro to Rust", "Section Review", and "The Rust Compiler". Start here if you are new to Rust.
 
-### To download repository:
+- **variables-and-mutability/**: Cargo project focused on Rust variables, mutability, and related concepts. Includes source code and review materials.
 
-On this GitHub page, click the green `Code` button, then select "Download ZIP". Unpack the zip and move the `learn-to-code-with-rust` directory to wherever you'd like.
+- **control-flow/**: Demonstrates Rust's control flow mechanisms (if, match, loops) with practical examples and challenges.
 
-![Github Download](assets/GithubDownload.png)
+- **data-types/**: Explores Rust's data types, including integers, floats, booleans, and custom types. Contains code samples and explanatory PDFs.
 
-## Working Through the Course
+- **functions/**: Contains examples and exercises on defining and using functions in Rust.
 
-The `learn-to-code-with-rust` folder contains multiple directories. Each folder is an independent Cargo project with a  `Cargo.toml` file.
+- **closures/**: Focuses on Rust closures, their syntax, and use cases.
 
-At the start of each course section, you'll find a note listing the Cargo project for that course.
+- **enums/**: Covers Rust enums, pattern matching, and related exercises.
 
-For example, the next section is called "Variables and Mutability" and has a corresponding `variables-and-mutability` folder.
+- **error-handling/**: Teaches error handling in Rust, including the use of `Result` and `Option` types.
 
-![Github Download](assets/SampleFolder.png)
+- **ownership/**, **lifetimes/**: Deep dives into Rust's ownership model and lifetime annotations, essential for safe memory management.
 
-Open up the section's folder in VSCode. There are two ways to accomplish this:
+- **traits/**, **generics/**: Explains Rust's trait system and generics for writing flexible, reusable code.
 
-- In VSCode, access the main menu. Select `File > Open Folder...`. Locate the section's project folder on your file system and select it.
+- **vectors/**, **hash-maps/**, **slices/**, **strings/**: Modules dedicated to Rust's collection types and string handling.
 
-![Github Download](assets/OpenFolder.png)
+- **structs/**: Covers struct definitions, usage, and related concepts.
 
-- In Terminal/PowerShell, navigate into the section's folder with the `cd` command. Then, open the folder in VSCode with `code .`
+- **iterators/**: Practical examples of using iterators in Rust.
+
+- **option-and-result-enums/**: Focuses on Rust's powerful enums for error and optional value handling.
+
+- **playground/**: A sandbox for experimenting with Rust code outside the main modules.
+
+- **testing/**: Contains examples and exercises for writing and running tests in Rust.
+
+- **random/**, **fitness/**, **saladworks/**, **warehouse/**: Additional projects and challenges to reinforce learning and apply Rust in real-world scenarios.
+
+- **clean_folders.sh**: Utility script for cleaning up build artifacts and folders.
+
+- **README.md**: This file. Provides an overview and guidance for navigating the repository.
+
+## Getting Started
+
+To begin, clone the repository using Git or download it as a ZIP file. Each section can be opened independently in VS Code for focused learning:
 
 ```sh
-$ cd variables-and-mutability
-
-$ code .
+git clone <repository-url>
 ```
+
+Or download and extract the ZIP from GitHub.
+
+Open a section folder in VS Code using:
+
+```sh
+cd <section-folder>
+code .
+```
+
+Refer to the assets for visual instructions and the PDFs for in-depth explanations. Progress through the folders as you advance in your Rust learning journey.
+
+---
+
+For questions or contributions, please open an issue or submit a pull request.
